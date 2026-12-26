@@ -1,0 +1,4 @@
+node_modules/
+.env
+# Private signing key. Never commit this file.
+keys.json
